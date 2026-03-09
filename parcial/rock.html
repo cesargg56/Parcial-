@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Musica Todo</title>
+<link rel="stylesheet" href="styles.css">
+<script src="scripts.js" defer></script>
+</head>
+
+<body>
+
+<header>
+<h1 class="titulo">Musica Todo</h1>
+</header>
+
+
+
+<nav class="nav">
+
+<a href="index.html">Inicio</a>
+<a href="rock.html">Rock</a>
+<a href="clasica.html">Clasica</a>
+<a href="pop.html">Pop</a>
+
+</nav>
+
+<main>
+
+    <div class=".descrip">
+        <a>KISS es una icónica banda estadounidense de hard rock formada en Nueva York en 1973 por Paul Stanley, Gene Simmons, Peter Criss y Ace Frehley, reconocida por sus elaborados maquillajes, trajes teatrales y espectáculos con pirotecnia. Famosos por éxitos como "Rock and Roll All Nite" y álbumes como Alive! (1975) y Destroyer (1976), la banda influyó enormemente en el género y se retiró de los escenarios en diciembre de 2023.</a>
+    </div>
+
+<!-- ROCK -->
+
+<div class="cuadro">
+
+<img src="img/rock.jpg" class="imagen">
+
+<div class="texto">
+
+<p>
+La mejor banda de rock
+para escuchar rock
+no te decepcionará.
+</p>
+
+</div>
+
+<button onclick="alternar('rockAudio')" class="btn">
+Reproducir
+</button>
+
+<audio id="rockAudio">
+<source src="music/rock.mp3">
+</audio>
+
+</div>
+
+
+
+</main>
+
+<footer>
+
+<p>Musica Todo © 2026</p>
+
+</footer>
+
+</body>
+</html>

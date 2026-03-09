@@ -1,0 +1,123 @@
+body{
+background:white;
+font-family:Arial;
+margin:0;
+}
+
+/* TITULO */
+
+.titulo{
+text-align:center;
+color:blue;
+}
+
+
+
+/* CUADROS CAFE */
+
+.cuadro{
+background:brown;
+color:white;
+margin:20px;
+padding:20px;
+display:flex;
+align-items:center;
+justify-content:space-between;
+flex-wrap:wrap;
+}
+
+.descrip{
+background:rgb(0, 0, 0);
+color:white;
+margin:20px;
+padding:20px;
+display:flex;
+align-items:left;
+justify-content:space-between;
+flex-wrap:wrap;
+}
+/* IMAGEN */
+
+.imagen{
+width:150px;
+height:150px;
+object-fit:cover;
+}
+
+/* TEXTO */
+
+.texto{
+width:40%;
+}
+
+/* BOTON AZUL */
+
+.btn{
+background:blue;
+color:white;
+border:none;
+padding:10px 20px;
+cursor:pointer;
+}
+
+/* FOOTER */
+
+footer{
+background:orange;
+color:white;
+text-align:left;
+padding:20px;
+}
+
+/* RESPONSIVE */
+
+@media (max-width:768px){
+
+.cuadro{
+flex-direction:column;
+text-align:center;
+}
+
+.texto{
+width:100%;
+margin:10px 0;
+}
+
+.imagen{
+margin-bottom:10px;
+}
+
+}
+.nav{
+background:orange;
+padding:20px;
+display:flex;
+justify-content:center;
+gap:40px; /* separa los botones */
+}
+
+.nav a{
+background:red;
+color:white;
+padding:10px 20px;
+text-decoration:none;
+border-radius:5px;
+}
+a{
+text-decoration:none;
+color:black;
+}
+html, body{
+height:100%;
+margin:0;
+}
+
+body{
+display:flex;
+flex-direction:column;
+min-height:100vh;
+}
+
+main{
+flex:1;
+}

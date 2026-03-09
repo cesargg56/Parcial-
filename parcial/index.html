@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Musica Todo</title>
+<link rel="stylesheet" href="styles.css">
+<script src="scripts.js" defer></script>
+</head>
+
+<body>
+
+<header>
+<h1 class="titulo">Musica Todo</h1>
+</header>
+
+<nav class="nav">
+
+<a href="index.html">Inicio</a>
+<a href="rock.html">Rock</a>
+<a href="clasica.html">Clasica</a>
+<a href="pop.html">Pop</a>
+
+</nav>
+
+<main>
+
+<!-- ROCK -->
+
+<div class="cuadro">
+
+<img src="img/rock.jpg" class="imagen">
+
+<div class="texto">
+
+<p>
+La mejor banda de rock
+para escuchar rock
+no te decepcionará.
+</p>
+
+</div>
+
+<button onclick="alternar('rockAudio')" class="btn">
+Reproducir
+</button>
+
+<audio id="rockAudio">
+<source src="music/rock.mp3">
+</audio>
+
+</div>
+
+
+<!-- CLASICA -->
+
+<div class="cuadro">
+
+<img src="img/clasica.jpg" class="imagen">
+
+<div class="texto">
+
+<p>
+Si lo tuyo es la música clásica
+escucha este contenido
+no te decepcionará.
+</p>
+
+</div>
+
+<button onclick="alternar('clasicaAudio')" class="btn">
+Reproducir
+</button>
+
+<audio id="clasicaAudio">
+<source src="music/clasica.mp3">
+</audio>
+
+</div>
+
+
+<!-- POP -->
+
+<div class="cuadro">
+
+<img src="img/pop.jpg" class="imagen">
+
+<div class="texto">
+
+<p>
+Si te gusta el pop
+escucha a Michael Jackson
+el mejor del pop.
+</p>
+
+</div>
+
+<button onclick="alternar('popAudio')" class="btn">
+Reproducir
+</button>
+
+<audio id="popAudio">
+<source src="music/pop.mp3">
+</audio>
+
+</div>
+
+</main>
+
+<footer>
+
+<p>Musica Todo © 2026</p>
+
+</footer>
+
+</body>
+</html>
